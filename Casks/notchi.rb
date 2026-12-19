@@ -1,6 +1,6 @@
 cask "notchi" do
-  version "0.9.74"
-  sha256 "f1f6f9e1867acf51158fc78dd24e37647d7cbe39de39ac3ca6e29997a5431abd"
+  version "0.9.75"
+  sha256 "3cf14b6ef5ac28cf6ca89c8b5b458fcc46ba0ae6518c7e333a0b6686674f88e2"
 
   url "https://github.com/cyrus-cai/notchi/releases/download/v#{version}/Notchi-v#{version}.zip"
   name "Notchi"
@@ -11,7 +11,7 @@ cask "notchi" do
   # and replaces its own bundle in place — the very Notchi.app this cask put in
   # /Applications. Homebrew reads the installed version from its own receipt,
   # never from the bundle, so declaring `false` here was a lie with teeth: a
-  # user who installed 0.6.1 from the tap and then updated in-app to 0.6.3 still
+  #  user who installed 0.6.1 from the tap and then updated in-app to 0.6.3 still
   # has `0.6.1` on the receipt, and the next `brew upgrade` would write this
   # cask's older version straight over the newer app on disk. Declaring the
   # truth keeps brew out of that loop; `--greedy` still forces an upgrade, which
